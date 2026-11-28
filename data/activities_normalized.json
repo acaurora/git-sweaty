@@ -17171,5 +17171,18 @@
     "start_date_local": "2026-11-26T08:03:02Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 16125.4,
+    "elevation_gain": 28.0,
+    "id": "21158284902",
+    "moving_time": 5043.0,
+    "name": "10mi Progressive Long Run / Tis the season for dangerous driving",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-28T11:14:17Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

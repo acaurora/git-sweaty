@@ -11888,6 +11888,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21133721737",
       "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 11,
+      "name": "10mi Progressive Long Run / Tis the season for dangerous driving",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21158284902",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -22457,6 +22466,15 @@
           "distance": 6954.0,
           "elevation_gain": 0.0,
           "moving_time": 2257.0
+        },
+        "2026-11-28": {
+          "activity_ids": [
+            "21158284902"
+          ],
+          "count": 1,
+          "distance": 16125.4,
+          "elevation_gain": 28.0,
+          "moving_time": 5043.0
         }
       },
       "WeightTraining": {
@@ -22979,7 +22997,7 @@
       }
     }
   },
-  "generated_at": "2026-11-27T23:07:29.361625+00:00",
+  "generated_at": "2026-11-28T21:59:09.475908+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/12822",
   "repo": "acaurora/git-sweaty",
