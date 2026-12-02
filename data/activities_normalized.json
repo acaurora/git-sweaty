@@ -17191,10 +17191,23 @@
     "elevation_gain": 0.0,
     "id": "21169864789",
     "moving_time": 2960.0,
-    "name": "5.5mi Easy Run",
+    "name": "5.5mi Easy Run on the Dreadmill",
     "raw_activity_type": "Run",
     "raw_type": "Run",
     "start_date_local": "2026-11-29T10:20:06Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 8865.7,
+    "elevation_gain": 10.2,
+    "id": "21194703450",
+    "moving_time": 2858.0,
+    "name": "5.5mi Easy Run / Trending faster while running on feel",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-01T13:03:02Z",
     "type": "Run",
     "year": 2026
   }

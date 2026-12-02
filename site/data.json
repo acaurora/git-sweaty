@@ -11901,10 +11901,19 @@
     {
       "date": "2026-11-29",
       "hour": 10,
-      "name": "5.5mi Easy Run",
+      "name": "5.5mi Easy Run on the Dreadmill",
       "subtype": "Run",
       "type": "Run",
       "url": "https://www.strava.com/activities/21169864789",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-01",
+      "hour": 13,
+      "name": "5.5mi Easy Run / Trending faster while running on feel",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21194703450",
       "year": 2026
     }
   ],
@@ -22493,6 +22502,15 @@
           "distance": 8854.5,
           "elevation_gain": 0.0,
           "moving_time": 2960.0
+        },
+        "2026-12-01": {
+          "activity_ids": [
+            "21194703450"
+          ],
+          "count": 1,
+          "distance": 8865.7,
+          "elevation_gain": 10.2,
+          "moving_time": 2858.0
         }
       },
       "WeightTraining": {
@@ -23015,7 +23033,7 @@
       }
     }
   },
-  "generated_at": "2026-12-01T05:21:50.770400+00:00",
+  "generated_at": "2026-12-02T12:48:19.341714+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/12822",
   "repo": "acaurora/git-sweaty",
