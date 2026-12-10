@@ -17223,5 +17223,18 @@
     "start_date_local": "2026-12-02T12:35:09Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 8960.7,
+    "elevation_gain": 0.0,
+    "id": "21292473405",
+    "moving_time": 2849.0,
+    "name": "Rolling 800s on the dreadmill",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-09T16:32:05Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
