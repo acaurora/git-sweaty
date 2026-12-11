@@ -11933,6 +11933,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21292473405",
       "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "hour": 13,
+      "name": "5.5mi Easy Run in between the rain.",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21302275499",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -22547,6 +22556,15 @@
           "distance": 8960.7,
           "elevation_gain": 0.0,
           "moving_time": 2849.0
+        },
+        "2026-12-10": {
+          "activity_ids": [
+            "21302275499"
+          ],
+          "count": 1,
+          "distance": 8871.5,
+          "elevation_gain": 10.2,
+          "moving_time": 2916.0
         }
       },
       "WeightTraining": {
@@ -23069,7 +23087,7 @@
       }
     }
   },
-  "generated_at": "2026-12-10T05:24:23.658582+00:00",
+  "generated_at": "2026-12-11T07:24:40.471180+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/12822",
   "repo": "acaurora/git-sweaty",
