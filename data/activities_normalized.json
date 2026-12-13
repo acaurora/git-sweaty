@@ -17249,5 +17249,18 @@
     "start_date_local": "2026-12-10T13:19:07Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 16109.6,
+    "elevation_gain": 106.5,
+    "id": "21325474596",
+    "moving_time": 5297.0,
+    "name": "10mi Long Run / Cold Cruising with the EVO SL2s",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-12T13:28:25Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
