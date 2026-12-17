@@ -11960,6 +11960,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21359260043",
       "year": 2026
+    },
+    {
+      "date": "2026-12-16",
+      "hour": 17,
+      "name": "Over and Unders 1km",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21373112746",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -22601,6 +22610,15 @@
           "distance": 8862.3,
           "elevation_gain": 10.2,
           "moving_time": 2886.0
+        },
+        "2026-12-16": {
+          "activity_ids": [
+            "21373112746"
+          ],
+          "count": 1,
+          "distance": 8913.5,
+          "elevation_gain": 0.0,
+          "moving_time": 2718.0
         }
       },
       "WeightTraining": {
@@ -23123,7 +23141,7 @@
       }
     }
   },
-  "generated_at": "2026-12-16T22:27:54.918049+00:00",
+  "generated_at": "2026-12-17T19:29:28.838056+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/12822",
   "repo": "acaurora/git-sweaty",
