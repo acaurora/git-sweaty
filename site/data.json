@@ -11969,6 +11969,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21373112746",
       "year": 2026
+    },
+    {
+      "date": "2026-12-17",
+      "hour": 17,
+      "name": "5.5mi Easy Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21384019349",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -22619,6 +22628,15 @@
           "distance": 8913.5,
           "elevation_gain": 0.0,
           "moving_time": 2718.0
+        },
+        "2026-12-17": {
+          "activity_ids": [
+            "21384019349"
+          ],
+          "count": 1,
+          "distance": 8853.3,
+          "elevation_gain": 0.0,
+          "moving_time": 2960.0
         }
       },
       "WeightTraining": {
@@ -23141,7 +23159,7 @@
       }
     }
   },
-  "generated_at": "2026-12-17T19:29:28.838056+00:00",
+  "generated_at": "2026-12-18T19:25:59.028102+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/12822",
   "repo": "acaurora/git-sweaty",
