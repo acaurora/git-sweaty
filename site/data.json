@@ -12005,6 +12005,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21499011780",
       "year": 2026
+    },
+    {
+      "date": "2026-12-30",
+      "hour": 14,
+      "name": "4.5mi Easy Run / I\u2019m not cold you\u2019re cold \ud83e\udd76",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21528054685",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -22691,6 +22700,15 @@
           "distance": 7253.2,
           "elevation_gain": 11.3,
           "moving_time": 2340.0
+        },
+        "2026-12-30": {
+          "activity_ids": [
+            "21528054685"
+          ],
+          "count": 1,
+          "distance": 7269.9,
+          "elevation_gain": 8.6,
+          "moving_time": 2344.0
         }
       },
       "WeightTraining": {
@@ -23213,7 +23231,7 @@
       }
     }
   },
-  "generated_at": "2026-12-29T21:40:59.015169+00:00",
+  "generated_at": "2026-12-30T23:53:51.592904+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/12822",
   "repo": "acaurora/git-sweaty",

@@ -17340,5 +17340,18 @@
     "start_date_local": "2026-12-28T07:39:41Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 7269.9,
+    "elevation_gain": 8.6,
+    "id": "21528054685",
+    "moving_time": 2344.0,
+    "name": "4.5mi Easy Run / I\u2019m not cold you\u2019re cold \ud83e\udd76",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-30T14:53:43Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
