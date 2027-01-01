@@ -17353,5 +17353,18 @@
     "start_date_local": "2026-12-30T14:53:43Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 6364.2,
+    "elevation_gain": 44.5,
+    "id": "21547411253",
+    "moving_time": 1917.0,
+    "name": "5km Time Trial / Burning the matches",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2027-01-01T08:40:08Z",
+    "type": "Run",
+    "year": 2027
   }
 ]
